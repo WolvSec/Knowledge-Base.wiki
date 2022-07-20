@@ -1,6 +1,8 @@
+Ghidra is a static reverse engineering tool made by the NSA that works with almost all architectures and platforms. It technically has a debugger but it is not as complete as IDA and is in its early stages.
+
 # Install
 
-### MacOS
+### macOS
 `brew install --cask ghidra`
 ### Other
 - Install the latest Java JDK
