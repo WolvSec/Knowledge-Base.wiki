@@ -1,6 +1,7 @@
 # Install
 
-Download the latest release from: https://github.com/NationalSecurityAgency/ghidra/releases in addition to Java
+- Install the latest Java JDK
+- Download the latest release from: https://github.com/NationalSecurityAgency/ghidra/releases
 
 # Videos
 
