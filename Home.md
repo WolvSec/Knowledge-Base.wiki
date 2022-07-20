@@ -2,6 +2,13 @@ Welcome to the Wolverine Security Club Knowledge Base!
 
 ## Getting Started
 
-If you are a beginner, use our custom VM!
+### Setup
 
-If you are more advanced, check out our tutorial on environment setup.
+If you are a beginner, use our custom VM with all the tools preinstalled!
+
+If you are more advanced, check out our tutorials for each tool and install them yourselves. Recommended as it gives you a more holistic understanding on the tooling environment.
+
+
+### CTFs
+
+Work your way through several picoCTF challenges to start off.
