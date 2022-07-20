@@ -4,4 +4,4 @@ Download the latest release from: https://github.com/NationalSecurityAgency/ghid
 
 # Videos
 
-https://www.youtube.com/watch?v=fTGTnrgjuGA
+https://youtu.be/fTGTnrgjuGA
