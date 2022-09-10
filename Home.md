@@ -18,3 +18,7 @@ Here is a good way to approach them:
 1) If you are new to CTFs try some of the lower point ones
 2) When you get completely stuck look up the challenge on YouTube and watch a tutorial
 3) Solve, look for similar problems and do them without looking much up
+
+### Writeups
+
+See the [writeups](Writeups) page for examples. Writeups are a great way to walk through a sample challenge. It is insightful to see the approach of others so that you can pull from that experience when you see a similar problem.
