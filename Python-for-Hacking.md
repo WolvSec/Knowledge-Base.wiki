@@ -18,3 +18,5 @@ Turning a number into its character representation with [`chr`](https://docs.pyt
 >>> chr(66)
 'B'
 ```
+
+This should be for quick operations. Any actual work should be done with [pwntools](pwntools) or a similar library
