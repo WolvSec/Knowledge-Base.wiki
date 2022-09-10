@@ -22,7 +22,7 @@ There are wide a variety of attacks that can be conducted on websites. One could
 3. Read the client source code (View Page Source) to see how it interacts with the server and potentially find hidden information
 4. Read the server code (if provided) to see how the server handles requests from the client
 5. Try to find what the goal is (where the flag will be stored) based on source code and context
-   1. If an "admin bot" website that visits any URL you give it is provided, the goal is to probably provide a URL to the bot that makes it perform a certain action or leak certain information
+   1. If the challenge provides an "admin bot" website that visits any URL you give it, the goal is to probably provide a URL to the bot that makes it perform a certain action or leak certain information
 6. Look for weak points, such as: JavaScript weirdness, weak type checks, unsensitized user input, unsatisfied file paths, SQL injections, XSS injections
 7. If relevant, use Burp Suite to inspect requests you make and tweak the requests to try to get different results
 8. Craft an attack plan and execute it. Depending on the situation you will either use tools like Burp Suite, write a solve script, or just manually carry out the attack.
