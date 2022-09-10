@@ -2,6 +2,13 @@
 
 Pwning is the art of exploiting an already running system. Usually we already have the binary and if we are lucky the source code.
 
+# Challenges
+
+* `Overflow0` on our CTFd server (beginner friendly)
+* `Ret0` on our CTFd server (beginner friendly)
+* `buffer overflow 0` on picoCTF: https://play.picoctf.org/practice/challenge/257
+* Others on our CTFd
+
 # Videos
 
 https://youtu.be/oS2O75H57qU
