@@ -1,3 +1,0 @@
-# Docker
-
-# Virtual Machine (VM)
