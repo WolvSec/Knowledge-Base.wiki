@@ -25,4 +25,4 @@ See the [writeups](Writeups) page for examples. Writeups are a great way to walk
 
 ### Links
 
-`import string; 'uggcf://pgsq.jbyifrp.bet/'.translate(str.maketrans(string.ascii_lowercase, string.ascii_lowercase[13:] + string.ascii_lowercase[:13]))`
+https://ctfd.wolvsec.org/
