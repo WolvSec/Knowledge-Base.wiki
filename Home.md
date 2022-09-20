@@ -22,3 +22,7 @@ Here is a good way to approach them:
 ### Writeups
 
 See the [writeups](Writeups) page for examples. Writeups are a great way to walk through a sample challenge. It is insightful to see the approach of others so that you can pull from that experience when you see a similar problem.
+
+### Links
+
+`import string; 'uggcf://pgsq.jbyifrp.bet/'.translate(str.maketrans(string.ascii_lowercase, string.ascii_lowercase[13:] + string.ascii_lowercase[:13]))`
