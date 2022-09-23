@@ -2,7 +2,7 @@ Writeups are a great way to teach others what you learned while solving a challe
 
 CTFTime will show writeups per event.
 
-### Writeups from our Team
+### Writeups From WolvSec Members
 
 * SamXML: https://github.com/sambrow/ctf-writeups-2022
 * Quintin: https://github.com/qhdwight/ctf-writeups
