@@ -9,6 +9,10 @@ There are wide a variety of attacks that can be conducted on websites. One could
 - `BabyWeb` on our CTFd server (beginner friendly)
 - `Insp3ct0r` on PicoCTF (similar to `BabyWeb` but has a bit more) - https://jupiter.challenges.picoctf.org/problem/9670/
 - `dont-use-client-side` (beginner friendly, illustrates the concept of client-side vs server-side well) - https://jupiter.challenges.picoctf.org/problem/17682/
+- More beginner 
+  - `Passthru` on our CTFd server
+  - `BabyXSS` on our CTFd server
+  - `SQLiLite` on PicoCTF - https://play.picoctf.org/practice/challenge/304
 
 # Resources and Videos
 
