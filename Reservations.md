@@ -1,6 +1,6 @@
 ### LSA Reservation (Central)
 
-https://soas.umich.edu/lsa-room-reservations
+https://reservations.studentorgs.umich.edu/room_reservations
 
 ### For when no reservations
 
