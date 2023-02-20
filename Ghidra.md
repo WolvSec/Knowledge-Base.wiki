@@ -4,7 +4,12 @@ Ghidra is a static reverse engineering tool made by the NSA that works with almo
 
 ### macOS
 `brew install --cask ghidra`
-### Other
+
+### Linux
+- `sudo apt install flatpak`
+- `flatpak install flathub org.ghidra_sre.Ghidra`
+
+### Windows
 - Install the latest Java JDK
 - Download the latest release from: https://github.com/NationalSecurityAgency/ghidra/releases
 
