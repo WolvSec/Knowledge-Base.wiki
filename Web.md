@@ -31,6 +31,20 @@ There are wide a variety of attacks that can be conducted on websites. One could
 7. If relevant, use Burp Suite to inspect requests you make and tweak the requests to try to get different results
 8. Craft an attack plan and execute it. Depending on the situation you will either use tools like Burp Suite, write a solve script, or just manually carry out the attack.
 
+# Tools
+
+- Burp Suite (Community Edition) - https://portswigger.net/burp
+  - Can intercept requests you make to web servers
+  - Can alter and replicate requests you make to web servers
+- webhook - https://webhook.site
+  - Allows you to create a simple temporary web server that captures any requests made to it
+     - Great for exfiltrating data
+- requestbin - https://requestbin.com/r
+  - Similar to webhook, a bit simpler
+- ngrok - https://ngrok.com/
+  - Allows you to tunnel a web server running locally on your computer to the internet
+     - Useful if you need a server more complicated than a webhook
+
 # Notes
 Some subtleties about web technology:
 
