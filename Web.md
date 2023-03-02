@@ -30,3 +30,9 @@ There are wide a variety of attacks that can be conducted on websites. One could
 6. Look for weak points, such as: JavaScript weirdness, weak type checks, unsanitized user input, unsanitized file paths, SQL injections, XSS injections
 7. If relevant, use Burp Suite to inspect requests you make and tweak the requests to try to get different results
 8. Craft an attack plan and execute it. Depending on the situation you will either use tools like Burp Suite, write a solve script, or just manually carry out the attack.
+
+# Notes
+Some subtleties about web technology:
+
+### Client Session Cookies
+One may want to store a user's session data entirely inside of their cookie rather than on the server. This is useful for when creating a challenge where you want to save user state, but do not have a persistent server or database available. For node.js, two common middleware libraries for doing this are `cookie-session` (by Express) and `client-sessions` (by Mozilla). Interestingly, while the former is much more popular, it does not encrypt the data in the cookie, while the latter does. So, if the data in the user's cookie should be hidden from them, make sure to use `client-sessions`.
