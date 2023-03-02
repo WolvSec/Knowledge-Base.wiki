@@ -23,7 +23,7 @@ There are wide a variety of attacks that can be conducted on websites. One could
 # Workflow
 
 1. Open the website in a program like Burp Suite
-2. Interact with the website as a normal user to get an idea its purpose
+2. Interact with the website as a normal user to get an idea of its purpose
 3. Read the client source code (View Page Source) to see how it interacts with the server and potentially find hidden information
 4. Read the server code (if provided) to see how the server handles requests from the client
 5. Try to find what the goal is (where the flag will be stored) based on source code and context
