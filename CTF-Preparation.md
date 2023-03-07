@@ -1,6 +1,6 @@
 # Sponsors
 
-Start reaching out to sponsors 3 months before the CTF. Make sure to put concrete statistics about previous years attendees, challenges, etc.
+Start reaching out to sponsors 3 months before the CTF. Make sure to put concrete statistics about previous years attendees, challenges, etc. Usually there are sponsorship levels, such as platinum, gold, silver, etc. Each should have different amounts. Past a certain tier they can also add challenges.
 
 # CTFtime
 
