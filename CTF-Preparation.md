@@ -13,3 +13,11 @@ You could have the best CTF challenges in the world but it does not matter if no
 # Divisions & Prize Pools
 
 A common format is an open pool and a UMich student pool. They each have their own prize pool. In 2022 we did $500, $300, and $100 for 1st, 2nd, and 3rd place respectively. Amounts exceeding $600 can complicate taxes.
+
+# Infrastructure
+
+Ideally get the Google sponsorship which will pay for free GCloud hosting. kCTF is a good choice for scaling up dynamic challenges that can exist in Docker containers.
+
+# Challenge Authroing
+
+Start asking for challenges EARLY! Even around 6 months in advance or so. Leave around 2 weeks or more for testing challenges. One strategy is to pair up challenge authors with others so personalized feedback can be provided.
