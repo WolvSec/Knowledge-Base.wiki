@@ -8,7 +8,7 @@ Request a CTFtime event via TODO. TODO say something about their slack?
 
 # Marketing the Event
 
-You could have the best CTF challenges in the world but it does not matter if no one comes.
+You could have the best CTF challenges in the world but it does not matter if no one comes. In previous years we made banners and displayed them on the diag (TODO put links here how to do and lead time).
 
 # Divisions & Prize Pools
 
