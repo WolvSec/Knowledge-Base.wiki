@@ -18,6 +18,6 @@ A common format is an open pool and a UMich student pool. They each have their o
 
 Ideally get the Google sponsorship which will pay for free GCloud hosting. kCTF is a good choice for scaling up dynamic challenges that can exist in Docker containers.
 
-# Challenge Authroing
+# Challenges
 
-Start asking for challenges EARLY! Even around 6 months in advance or so. Leave around 2 weeks or more for testing challenges. One strategy is to pair up challenge authors with others so personalized feedback can be provided.
+Start asking for challenges EARLY! Even around 6 months in advance or so. Leave around 2 weeks or more for testing challenges. One strategy is to pair up challenge authors with others so personalized feedback can be provided. Guide [here](./Challenge-Authoring) for authoring.
