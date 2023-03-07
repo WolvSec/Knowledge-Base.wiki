@@ -4,7 +4,7 @@ Start reaching out to sponsors 3 months before the CTF. Make sure to put concret
 
 # CTFtime
 
-Request a CTFtime event via TODO. TODO say something about their slack?
+Request a CTFtime event via CTFTime website, renewing the event from last year. This way the rating is the same as last CTF. Aim to do this no later than 6 months before the event, to both ensure there's no overlapping CTFs and to get it approved on-time.
 
 # Marketing the Event
 
