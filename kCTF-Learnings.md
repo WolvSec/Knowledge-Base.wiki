@@ -19,6 +19,8 @@ sudo apt-get update && sudo apt-get install google-cloud-cli google-cloud-sdk-gk
 
 Follow the guide here: https://google.github.io/kctf/google-cloud.html
 
+It is smart to use an account when has the free $300 in credits to start. You must also set up billing to start using all of the features necessary to run kCTF. It may be smart to set up a budget with alerts to make sure you don't go over during testing.
+
 ### Useful Commands
 
 `kctf cluster stop` Shuts down the current cluster. This takes a while on GCloud.
