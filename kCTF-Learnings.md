@@ -2,11 +2,15 @@
 
 For PWN challenges and Crypto challenges which require TCP connection. Web challenges that use HTTPS can use GCloud Run.
 
+### Homework
+
+**Read all of https://google.github.io/kctf/**! The docs are really good and cover a lot.
+
 ### Local Setup (Ubuntu 20.04)
 
 First it is recommended to get used to kctf by running it locally. Follow the instructions here: https://google.github.io/kctf/local-testing.html
 
-Then install the gcloud SDK. On Ubuntu 20.04 I was able to do:
+Then install the gcloud SDK:
 
 ```shell
 sudo apt-get install apt-transport-https ca-certificates gnupg
