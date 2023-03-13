@@ -11,4 +11,14 @@ sudo apt-get update && sudo apt-get install google-cloud-cli google-cloud-sdk-gk
 
 Follow the guide here: https://google.github.io/kctf/google-cloud.html
 
-Make sure to shut down clusters after you are done! With `kctf cluster stop`. This takes a while.
+### Useful Commands
+
+`kctf cluster stop` Shuts down the current cluster. This takes a while on GCloud.
+
+`kctf chal start` Use when you are in a challenge directory (e.g. there is a `challenge.yaml` present) to build the Docker containers and roll out a new version.
+
+`kctf chal list` Lists all challenges. It finds them by looking for directories with `challenge.yaml`
+
+`kctf cluster create local-cluster --start --type kind` Create a local cluster for testing (fast).
+
+`kctf cluster create --project <GCloud project ID> --domain-name <name>-codelab.kctf.cloud --start remote-cluster`
