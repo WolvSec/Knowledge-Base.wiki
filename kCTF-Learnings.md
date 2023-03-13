@@ -1,3 +1,7 @@
+### When to use kCTF
+
+For PWN challenges and Crypto challenges which require TCP connection. Web challenges that use HTTPS can use GCloud Run.
+
 ### Local Setup (Ubuntu 20.04)
 
 First it is recommended to get used to kctf by running it locally. Follow the instructions here: https://google.github.io/kctf/local-testing.html
@@ -21,8 +25,16 @@ Follow the guide here: https://google.github.io/kctf/google-cloud.html
 
 `kctf chal start` Use when you are in a challenge directory (e.g. there is a `challenge.yaml` present) to build the Docker containers and roll out a new version.
 
+`kctf chal stop` Use when you are in a challenge directory to stop a challenge.
+
 `kctf chal list` Lists all challenges. It finds them by looking for directories with `challenge.yaml`
 
 `kctf cluster create local-cluster --start --type kind` Create a local cluster for testing (fast).
 
 `kctf cluster create --project <GCloud project ID> --domain-name <name>-codelab.kctf.cloud --start remote-cluster`
+
+### Challenge URLs and Ports
+
+https://google.github.io/kctf/custom-domains.html
+
+Make sure to use different ports for each challenge!
