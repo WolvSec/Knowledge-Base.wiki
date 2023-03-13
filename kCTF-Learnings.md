@@ -1,3 +1,5 @@
+### Local Setup (Ubuntu 20.04)
+
 First it is recommended to get used to kctf by running it locally. Follow the instructions here: https://google.github.io/kctf/local-testing.html
 
 Then install the gcloud SDK. On Ubuntu 20.04 I was able to do:
@@ -8,6 +10,8 @@ echo "deb [signed-by=/usr/share/keyrings/cloud.google.gpg] https://packages.clou
 curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key --keyring /usr/share/keyrings/cloud.google.gpg add -
 sudo apt-get update && sudo apt-get install google-cloud-cli google-cloud-sdk-gke-gcloud-auth-plugin kubectl
 ```
+
+### GCloud Setup
 
 Follow the guide here: https://google.github.io/kctf/google-cloud.html
 
