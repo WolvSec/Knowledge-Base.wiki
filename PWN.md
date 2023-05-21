@@ -6,7 +6,7 @@ They give the URL and port for us to open a connection.
 We can then interact with that server.
 Importantly we want to craft a malicious input that we can send which somehow redirects code execution on the server.
 Often times we want to "pop a shell" which means we cause the server program to turn itself into bash.
-This is outside the scope of the paragraph but that often entails sending an input that causes the program to run `system('/bin/sh')`.
+This is outside the scope of the paragraph but that often entails sending an input that causes the program to run `execve('/bin/sh')`.
 
 We can then use that sell to do whatever we want in the server.
 Often this is just reading the filesystem which has a flag file.
@@ -15,6 +15,14 @@ If set up properly all instances all containerized.
 
 However we don't want to find the exploit using the server.
 We usually want to download the challenge, exploit it locally, and then use the same solution on the remote.
+
+<details open>
+<summary>Useful Commands</summary>
+
+* `checksec <file>` (can also do in `pwndbg`)
+* `ropper -f <file>`
+* `ropper -f <file> --search <regex>`
+</details>
 
 # Challenges
 
