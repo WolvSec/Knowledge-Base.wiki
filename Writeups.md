@@ -7,3 +7,4 @@ CTFTime will show writeups per event.
 * Sam: https://github.com/sambrow/ctf-writeups
 * Quintin: https://github.com/qhdwight/ctf-writeups
 * Nolan: https://github.com/Nolan1324/CTF-Writeups
+* Andre: https://github.com/AndreQuimper/Writeups
