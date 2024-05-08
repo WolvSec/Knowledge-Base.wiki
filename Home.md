@@ -11,13 +11,19 @@ If you are more advanced, check out our tutorials for each tool and install them
 
 ### CTFs
 
-Work your way through several [picoCTF](https://picoctf.org/) challenges to start off.
+First, take a look at [CTF 101](https://ctf101.org/).  
+Then, work your way through several [picoCTF](https://picoctf.org/) challenges to start off.
 
 Here is a good way to approach them:
 
 1) If you are new to CTFs try some of the lower point ones
 2) When you get completely stuck look up the challenge on YouTube and watch a tutorial
-3) Solve, look for similar problems and do them without looking much up
+3) Solve, look for similar problems and do them without looking much up  
+
+Once you have a feel for the very basics, look at our category-specific pages for resources specific to what you're interested in:
+- [PWN](https://github.com/WolvSec/Knowledge-Base/wiki/PWN)  
+- [Web](https://github.com/WolvSec/Knowledge-Base/wiki/Web)  
+- [Reverse Engineering](https://github.com/WolvSec/Knowledge-Base/wiki/Reverse-Engineering)
 
 ### Writeups
 
