@@ -1,4 +1,5 @@
 # PWN
+**If you want to get started on PWN it is heavily recommended that you first understand the basics of [REV](https://github.com/WolvSec/Knowledge-Base/wiki/Reverse-Engineering)**  
 
 Pwning is the art of exploiting an already running system.
 Generally there is a binary running on a server hosted by the CTF.
@@ -26,8 +27,6 @@ We usually want to download the challenge, exploit it locally, and then use the 
 
 # Challenges
 
-* `Overflow0` on our CTFd server (beginner friendly)
-* `Ret0` on our CTFd server (beginner friendly)
 * `buffer overflow 0` on picoCTF: https://play.picoctf.org/practice/challenge/257
 * Others on our CTFd
 
@@ -76,4 +75,9 @@ A must do is running `checksec` on this binary. There are four major mitigations
 - Stack Canary: Before the stack frame end there will be a unique value that is randomly generated at the launch of the program. It will be checked before the function executes its `leave` and `ret` instructions. So if you had a overflow but had to write over this the program would know and exit right away. You can either leak it it or get a more granular write primitive to skip over it.
 - RELRO: This means the PLT (Procedural Linkage Table) and GOT (Global Offset Table) have additional security measures. Specifically the GOT is read only. When you call a function to a linked library the code first goes to the GOT and looks up a value. One form of attacking is overwriting that table with a malicious address. This attempts to mitigate such behavior.
 
-These settings HIGHLY affect how you craft your solution.
+These settings HIGHLY affect how you craft your solution.  
+
+# Learning Resources  
+- Very good introduction by [Georgia Tech](https://tc.gts3.org/cs6265/tut/tut00-intro.html)  
+- Structured and more Comprehensive [Courses](https://pwn.college/)  
+- [Test Yourself](https://guyinatuxedo.github.io/index.html)
