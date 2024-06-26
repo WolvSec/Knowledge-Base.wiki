@@ -24,6 +24,7 @@ Once you have a feel for the very basics, look at our category-specific pages fo
 - [PWN](https://github.com/WolvSec/Knowledge-Base/wiki/PWN)  
 - [Web](https://github.com/WolvSec/Knowledge-Base/wiki/Web)  
 - [Reverse Engineering](https://github.com/WolvSec/Knowledge-Base/wiki/Reverse-Engineering)
+- [OSINT](https://github.com/WolvSec/Knowledge-Base/wiki/OSINT)  
 
 ### Writeups
 
