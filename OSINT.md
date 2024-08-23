@@ -43,3 +43,15 @@ Although most of this is just manually looking through google maps and street vi
 ![World-Elevation-Map](https://github.com/WolvSec/Knowledge-Base/assets/103012697/4b33325e-d62f-4739-afa9-0cc5513ded04)
 
 ## [Very helpful biome guide by r/worldbuilding](https://docs.google.com/document/d/1NLrw9ckm_oxtsASsFOsrzqy-3V8y4FvoAvzz4I45_QU/edit#heading=h.961zi6nqq06b)
+
+
+### Tip 2: How do the people look?
+
+Usually, the faces of the people in a photo will be blurred out but you can still look at their clothing, style and general characteristics to determine more about the location
+
+## [Police Uniforms around the world!](https://www.ranker.com/list/police-uniforms-around-the-world/ashley-reign)
+
+If you have anything of curiosity, then there is probably a tool to help you with it
+
+
+## Systems Intelligence
