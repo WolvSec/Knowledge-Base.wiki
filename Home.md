@@ -22,7 +22,8 @@ Here is a good way to approach them:
 
 Once you have a feel for the very basics, look at our category-specific pages for resources specific to what you're interested in:
 - [PWN](https://github.com/WolvSec/Knowledge-Base/wiki/PWN)  
-- [Web](https://github.com/WolvSec/Knowledge-Base/wiki/Web)  
+- [Web](https://github.com/WolvSec/Knowledge-Base/wiki/Web)
+- [Cryptography](https://github.com/WolvSec/Knowledge-Base/wiki/Cryptography)  
 - [Reverse Engineering](https://github.com/WolvSec/Knowledge-Base/wiki/Reverse-Engineering)
 - [OSINT](https://github.com/WolvSec/Knowledge-Base/wiki/OSINT)  
 
