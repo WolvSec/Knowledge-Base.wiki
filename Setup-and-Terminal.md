@@ -27,7 +27,7 @@ To install tools with brew, use `brew install <package>`.
 ## VM
 A virtual machine allows you to emulate a different operating system. This way you can have a Linux Operating system, while your main machine is a different operating system.  
 I recommend [downloading](https://www.vmware.com/products/desktop-hypervisor.html) `VMware Fusion` (MacOS) or `VMware Workstation Player` (Windows). If you are a student you can get a license for free!.  
-You can then install a [Ubuntu](https://ubuntu.com/download/desktop) (Linux) image on your Hypervisor. 
+You can then install a [Ubuntu](https://ubuntu.com/download/desktop) (Linux) image on your Hypervisor. (if you are running on an ARM chip you need to get an image for the ARM architecture which you can also find [here](https://cdimage.ubuntu.com/jammy/daily-live/current/)
 
 # Using the Terminal
 
