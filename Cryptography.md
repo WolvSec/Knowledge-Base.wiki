@@ -33,7 +33,7 @@ The three main principles of cryptography are C.I.A.:
 
 **Integrity**: A ciphertext cannot be modified in transit without alerting the recipient. Common ways of ensuring integrity include hash algorithms (e.g., HMAC, SHA-256) and increasing the entropy of each bit (e.g., AES, RSA).
 
-**Authentication**: Validates communication is between correct parties. If Alice wants to send a message to Bob, the message should not accidentally be sent to Charlie. A common authentication method is encrypting with a private key (e.g., RSA Authentication)
+**Availability**: If data is unavailable, it isn't useful to anyone. Examples of availability attacks are DoS attacks and ransom ware.
 
 Additionally, note that **obscurity does mean security**. Even if an attacker knows everything about a cryptosystem, it should be secure as long as the keys remain secret. 
 
